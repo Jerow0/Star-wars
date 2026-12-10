@@ -32,7 +32,10 @@ h1 {
   font-size: 4rem;
   line-height: 1.1;
 }
-
+p {
+  margin: 0;
+  color: #ffdc62;
+}
 nav {
   display: flex;
   flex-wrap: wrap;
@@ -111,4 +114,10 @@ footer {
     align-items: flex-start;
     gap: 12px;
   }
+}
+.logo {
+  width: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
 }

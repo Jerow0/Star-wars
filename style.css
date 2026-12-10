@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #090e18 url("../imagenes/galaxi.jpg") center / cover fixed;
+  color: #f3f1e8;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header, main, footer {
+  width: 92%;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+header {
+  padding: 52px 0 30px;
+  text-shadow: 0 1px 4px #080b12;
+}
+
+.subtitulo {
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+h1 {
+  margin: 0;
+  color: #ffdc62;
+  font-size: 4rem;
+  line-height: 1.1;
+}
+p {
+  margin: 0;
+  color: #ffdc62;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+}
+
+a {
+  color: #ffdf80;
+  text-underline-offset: 4px;
+}
+
+a:hover, a:focus-visible {
+  color: white;
+}
+
+main {
+  background-color: rgba(10, 16, 26, 0.95);
+  padding: 22px 32px;
+}
+
+h2, h3 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 0;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #bba052;
+}
+
+/* Foto y descripción de cada personaje */
+.tarjeta {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 24px 0;
+}
+
+.tarjeta + .tarjeta {
+  border-top: 1px solid #37404b;
+}
+
+.tarjeta img {
+  width: 150px;
+  height: 170px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+h3 {
+  margin: 0 0 8px;
+  font-size: 1.6rem;
+}
+
+.texto p {
+  margin: 0;
+}
+
+footer {
+  padding: 20px 0 36px;
+  text-shadow: 0 1px 4px #080b12;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding-top: 28px;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  .tarjeta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+.logo {
+  width: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
